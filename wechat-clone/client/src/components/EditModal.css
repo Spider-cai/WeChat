@@ -1,0 +1,88 @@
+.edit-modal {
+  background: white;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.edit-modal .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.edit-modal .modal-header h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.edit-modal .close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.edit-modal .modal-body {
+  padding: 20px;
+}
+
+.edit-modal input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.edit-modal input:focus {
+  outline: none;
+  border-color: #07c160;
+}
+
+.edit-modal .modal-footer {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid #eee;
+}
+
+.edit-modal .cancel-btn,
+.edit-modal .save-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.edit-modal .cancel-btn {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.edit-modal .cancel-btn:hover {
+  background: #e8e8e8;
+}
+
+.edit-modal .save-btn {
+  background: #07c160;
+  color: white;
+}
+
+.edit-modal .save-btn:hover {
+  background: #06ad56;
+}
+
+.edit-modal .save-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

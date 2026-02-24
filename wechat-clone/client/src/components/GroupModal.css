@@ -1,0 +1,197 @@
+.group-modal {
+  width: 450px;
+}
+
+.tab-bar {
+  display: flex;
+  border-bottom: 1px solid #eee;
+}
+
+.tab-bar .tab-btn {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.tab-bar .tab-btn.active {
+  color: #07c160;
+  font-weight: 500;
+  border-bottom: 2px solid #07c160;
+}
+
+.group-modal .search-box {
+  border-bottom: none;
+  padding: 16px 20px 8px;
+}
+
+.results-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  max-height: 300px;
+}
+
+.group-modal .result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.group-modal .result-item:hover {
+  background: #f5f5f5;
+}
+
+.group-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.group-avatar {
+  font-size: 36px;
+}
+
+.group-modal .details {
+  display: flex;
+  flex-direction: column;
+}
+
+.group-name {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+}
+
+.group-number-display {
+  font-size: 11px;
+  color: #07c160;
+  font-family: monospace;
+}
+
+.group-meta {
+  font-size: 12px;
+  color: #999;
+}
+
+.join-btn {
+  padding: 6px 16px;
+  background: #07c160;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.join-btn:hover {
+  background: #06ad56;
+}
+
+.join-btn.joined {
+  background: #e0e0e0;
+  color: #999;
+  cursor: default;
+}
+
+.join-btn:disabled {
+  background: #e0e0e0;
+  color: #999;
+  cursor: default;
+}
+
+/* 创建表单 */
+.create-form {
+  padding: 20px;
+}
+
+.create-form .form-group {
+  margin-bottom: 16px;
+}
+
+.create-form label {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.create-form input,
+.create-form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.create-form input:focus,
+.create-form textarea:focus {
+  outline: none;
+  border-color: #07c160;
+}
+
+.create-form textarea {
+  resize: vertical;
+}
+
+.avatar-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.avatar-option {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.avatar-option:hover {
+  background: #f5f5f5;
+}
+
+.avatar-option.selected {
+  border-color: #07c160;
+  background: rgba(7, 193, 96, 0.1);
+}
+
+.create-btn {
+  width: 100%;
+  padding: 12px;
+  background: #07c160;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 8px;
+}
+
+.create-btn:hover {
+  background: #06ad56;
+}
+
+.create-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,561 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.group-admin-modal {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: #07c160;
+  color: white;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.close-btn:hover {
+  opacity: 1;
+}
+
+.admin-tabs {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.2s;
+  border-bottom: 2px solid transparent;
+}
+
+.tab-btn:hover {
+  background: #f5f5f5;
+}
+
+.tab-btn.active {
+  color: #07c160;
+  border-bottom-color: #07c160;
+}
+
+.admin-message {
+  padding: 10px 20px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 14px;
+  text-align: center;
+}
+
+.admin-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+/* 成员列表 */
+.members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.member-count-info {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.member-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.member-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.member-avatar {
+  font-size: 28px;
+}
+
+.member-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.member-name {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.creator-badge {
+  font-size: 11px;
+  padding: 2px 6px;
+  background: #07c160;
+  color: white;
+  border-radius: 3px;
+  font-weight: normal;
+}
+
+.muted-badge {
+  font-size: 11px;
+  padding: 2px 6px;
+  background: #ff9800;
+  color: white;
+  border-radius: 3px;
+  font-weight: normal;
+}
+
+.member-number {
+  font-size: 12px;
+  color: #999;
+  font-family: monospace;
+}
+
+.member-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.member-actions .action-btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.member-actions .action-btn.mute {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.member-actions .action-btn.mute:hover {
+  background: #ffe0b2;
+}
+
+.member-actions .action-btn.unmute {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.member-actions .action-btn.unmute:hover {
+  background: #c8e6c9;
+}
+
+.member-actions .action-btn.kick {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.member-actions .action-btn.kick:hover {
+  background: #ffcdd2;
+}
+
+/* 邀请区域 */
+.invite-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #07c160;
+}
+
+.search-box button {
+  padding: 10px 16px;
+  background: #07c160;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.search-box button:hover {
+  background: #06a050;
+}
+
+.search-box button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.search-result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.search-result-item .user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-result-item .user-avatar {
+  font-size: 24px;
+}
+
+.search-result-item .user-name {
+  font-size: 14px;
+}
+
+.search-result-item .user-number {
+  font-size: 12px;
+  color: #999;
+  font-family: monospace;
+}
+
+.invite-btn {
+  padding: 6px 12px;
+  background: #07c160;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.invite-btn:hover {
+  background: #06a050;
+}
+
+/* 设置区域 */
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #fff3e0;
+  border-radius: 8px;
+  border-left: 4px solid #ff9800;
+}
+
+.setting-info h4 {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: #e65100;
+}
+
+.setting-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.dissolve-btn {
+  padding: 10px 16px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.dissolve-btn:hover {
+  background: #d32f2f;
+}
+
+/* 邀请好友列表 */
+.invite-hint {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.friends-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.friend-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.friend-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.friend-avatar {
+  font-size: 28px;
+}
+
+.friend-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.friend-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.friend-number {
+  font-size: 12px;
+  color: #999;
+  font-family: monospace;
+}
+
+.invite-btn {
+  padding: 6px 16px;
+  background: #07c160;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.invite-btn:hover {
+  background: #06a050;
+}
+
+/* 禁止邀请提示 */
+.invite-disabled-hint {
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 8px;
+  text-align: center;
+  color: #e65100;
+  font-size: 14px;
+}
+
+.no-friends-hint {
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+}
+
+/* 切换按钮 */
+.toggle-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.toggle-btn.enabled {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.toggle-btn.enabled:hover {
+  background: #ffe0b2;
+}
+
+.toggle-btn.disabled {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.toggle-btn.disabled:hover {
+  background: #c8e6c9;
+}
+
+/* 危险设置项 */
+.danger-item {
+  background: #ffebee;
+  border-left-color: #f44336;
+}
+
+.danger-item .setting-info h4 {
+  color: #c62828;
+}
+
+/* 禁止邀请徽章 */
+.no-invite-badge {
+  font-size: 11px;
+  padding: 2px 6px;
+  background: #9e9e9e;
+  color: white;
+  border-radius: 3px;
+  font-weight: normal;
+  margin-left: 4px;
+}
+
+/* 邀请模式切换 */
+.invite-mode-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.mode-tab {
+  flex: 1;
+  padding: 10px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.mode-tab:hover {
+  background: #e0e0e0;
+}
+
+.mode-tab.active {
+  background: #07c160;
+  color: white;
+}
+
+/* 设置信息头部 */
+.setting-info-header {
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.setting-info-header h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.setting-desc {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+/* 禁用按钮 */
+.invite-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.invite-btn:disabled:hover {
+  background: #ccc;
+}
+
+/* 已是好友标签 */
+.already-friend {
+  font-size: 12px;
+  color: #999;
+  padding: 4px 8px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+/* 自己标签 */
+.self-label {
+  font-size: 12px;
+  color: #999;
+}
+
+/* 加好友按钮 */
+.action-btn.add-friend {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.action-btn.add-friend:hover {
+  background: #bbdefb;
+}
+
+.action-btn.add-friend:disabled {
+  background: #ccc;
+  color: #999;
+  cursor: not-allowed;
+}
